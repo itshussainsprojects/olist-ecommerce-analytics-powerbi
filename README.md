@@ -4,6 +4,12 @@ A Brazilian e-commerce case study linking order activity, delivery performance a
 
 **Portfolio by [Hussain Ali](https://github.com/itshussainsprojects)**
 
+## Project walkthrough
+
+The project joins order, delivery, and review information to identify where fulfilment problems show up in customer feedback. It separates descriptive comparisons from review-risk prediction. The figure below is an original notebook output, not a Power BI screenshot.
+
+![Notebook chart: delivery performance and average reviews](images/notebook-analysis-01.png)
+
 ## What it covers
 
 - Summarize order value, freight and category performance.
