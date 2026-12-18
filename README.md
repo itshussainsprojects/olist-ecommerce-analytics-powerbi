@@ -12,6 +12,14 @@ A Brazilian e-commerce case study linking order activity, delivery performance a
 
 **Models compared:** Logistic regression, random forest and gradient boosting.
 
+## What the analysis found
+
+**Problem.** Revenue alone cannot show whether delivery problems are associated with weaker customer reviews.
+
+**Approach.** Join order and fulfilment tables, engineer delivery features, compare on-time and late orders, then evaluate three low-review classifiers on a stratified 80/20 split. Report views move from sales to fulfilment to model risk.
+
+**Evidence.** In the stored analysis sample, **4,488 orders (8.0%)** were late. Late orders averaged **3.27/5**, versus **4.49/5** for on-time orders. Random Forest scored **0.673 ROC-AUC** for low-review classification. The first operational decision supported by this analysis is to investigate delivery delays; scores are associative and the classifier is exploratory.
+
 ## Power BI report pages
 
 - Sales Overview Dashboard
